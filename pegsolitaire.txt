@@ -1,11 +1,31 @@
-This app only stores information internally, no information leaves the app.
+Privacy Policy – Peg Solitaire (Solitär, Solitaire, Senku)
+Last updated: 30 December 2026
 
-Information that is stored is:
-  - The status of the most reason unfinished game.
-  - Highscore with name/tag of your choice, points achieved and time needed..
+The app does not collect any personal data and does not send any data to the
+developer or to third parties. It has no internet access, no ads and no tracking.
 
-The highscores can be deleted by pressing for more than 10 seconds on the name of the solitaire for which you want to delete the highscores.
+Information stored on your device:
+  - Unfinished games (one per board), including moves and time
+  - Highscores with the name you enter, score and time
+  - The number of perfect games per board
 
-The data will not be used for any other purpose than to display the highscore in the app.
+This information is only used to continue your games and to show the highscores.
 
-For further questions please contact sebastian.johann93@gmail.com.
+Export and import:
+You can export your highscores to a file. This only happens when you press the
+export button, and you choose where the file is saved. The file contains the names,
+scores, times and numbers of perfect games. It is not encrypted. If you save it to
+a cloud service or share it, the terms of that service apply.
+
+Android backup:
+Depending on your device settings, Android may back up the app data to your Google
+account. The developer has no access to this backup.
+
+Deleting your data:
+  - Highscores: press the trash can below the highscores of a board. The number of
+    perfect games is kept.
+  - All data on the device: clear the app's storage in the Android settings or
+    uninstall the app.
+  - Exported files and backups have to be deleted separately.
+
+If you have any questions, please contact sebastian.johann93@gmail.com.
