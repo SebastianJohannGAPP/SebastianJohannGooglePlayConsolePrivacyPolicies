@@ -1,0 +1,42 @@
+Privacy Policy – Nimblock
+Last updated: 30 December 2026
+
+The app does not collect any personal data and does not send any data to the
+developer. It has no internet access, no ads and no tracking. The only permission
+it uses is vibration, which can be turned off in the settings.
+
+Information stored on your device:
+  - Settings and tutorial progress
+  - Best times, medals and high scores with the name you enter
+  - Recordings of your control inputs during a run ("ghosts")
+  - Ghosts you have added from friends, with the names they entered
+
+This information is only used to run the game, to show your results and to replay
+ghosts. It is kept in the app's private storage until you delete it.
+
+Sending and adding ghosts:
+You can send a ghost to a friend as a text message. This only happens when you
+press the button, and you choose the app and the recipient. The text contains the
+name you enter, the track, your time and the recorded run. The app only reads the
+clipboard when you press the button to paste a friend's ghost.
+
+Backup file:
+You can save your game data to a file and import it again. This only happens when
+you press the button, and you choose where the file goes. The file contains your
+results, the names and the ghosts, including those from friends. A copy may remain
+in the app's cache on your device.
+
+Ghost messages and backup files are not encrypted by the app. If you send them or
+save them to a cloud service, the terms of that service apply.
+
+Android backup:
+Depending on your device settings, Android may back up the app data to your Google
+account or copy it to a new device. The developer has no access to this backup.
+
+Deleting your data:
+  - Ghosts from friends: delete them one by one in the ghost menu of a track.
+  - All data on the device: clear the app's storage in the Android settings or
+    uninstall the app.
+  - Sent ghosts, backup files and Android backups have to be deleted separately.
+
+If you have any questions, please contact sebastian.johann93@gmail.com.
